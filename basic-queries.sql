@@ -28,3 +28,12 @@ FROM Products
 WHERE UnitsInStock = 0
 AND UnitsOnOrder >= 1
 ORDER BY ProductName ASC;
+-- 8. What is the name of the table that holds the types (categories) of the items Northwind sells?
+-- 9. Write a query that lists all of the columns and all the rows of the categories table. What is the category id of seafood?
+-- 10. Examine the Products table. How does it identify the type (category) of each item sold? Write a query to list all of the seafood items we carry.
+-- 11. What are the first and last names of all of the Northwind employees?
+-- 12. What employees have "manager" in their titles?
+-- 13. List the distinct job titles in employees.
+-- 14. What employees have a salary that is between $2000 and $2500?
+-- 15. List all the information about all of Northwind's suppliers.
+-- 16. Examine the Products table. How do you know what supplier supplies each product? Write a query to list all the items that "Tokyo Traders" supplies to Northwind
