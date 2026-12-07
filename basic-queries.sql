@@ -29,11 +29,39 @@ WHERE UnitsInStock = 0
 AND UnitsOnOrder >= 1
 ORDER BY ProductName ASC;
 -- 8. What is the name of the table that holds the types (categories) of the items Northwind sells?
+-- Categories
 -- 9. Write a query that lists all of the columns and all the rows of the categories table. What is the category id of seafood?
+SELECT *
+FROM Categories;
+-- 8
 -- 10. Examine the Products table. How does it identify the type (category) of each item sold? Write a query to list all of the seafood items we carry.
+-- It uses CategoryID to identify the category.
+SELECT Products.ProductID, Products.ProductName
+FROM Products
+JOIN Categories
+ON Products.CategoryID = Categories.CategoryID
+WHERE Categories.CategoryName = 'Seafood';
 -- 11. What are the first and last names of all of the Northwind employees?
+SELECT FirstName, LastName
+FROM Employees;
 -- 12. What employees have "manager" in their titles?
+SELECT FirstName, LastName, Title
+FROM Employees
+WHERE Title LIKE '%manager%';
 -- 13. List the distinct job titles in employees.
+SELECT DISTINCT Title
+FROM Employees;
 -- 14. What employees have a salary that is between $2000 and $2500?
+SELECT FirstName, LastName, Salary
+FROM Employees
+WHERE Salary BETWEEN 2000 AND 2500;
 -- 15. List all the information about all of Northwind's suppliers.
+SELECT *
+FROM Suppliers;
 -- 16. Examine the Products table. How do you know what supplier supplies each product? Write a query to list all the items that "Tokyo Traders" supplies to Northwind
+-- It uses SupplierID to identify the supplier.
+SELECT Products.ProductID, Products.ProductName
+FROM Products
+JOIN Suppliers
+ON Products.SupplierID = Suppliers.SupplierID
+WHERE Suppliers.CompanyName = 'Tokyo Traders';
