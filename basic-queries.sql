@@ -40,7 +40,7 @@ SELECT Products.ProductID, Products.ProductName
 FROM Products
 JOIN Categories
 ON Products.CategoryID = Categories.CategoryID
-WHERE Categories.CategoryName = 'Seafood';
+WHERE Categories.CategoryName LIKE 'Seafood';
 -- 11. What are the first and last names of all of the Northwind employees?
 SELECT FirstName, LastName
 FROM Employees;
@@ -64,4 +64,4 @@ SELECT Products.ProductID, Products.ProductName
 FROM Products
 JOIN Suppliers
 ON Products.SupplierID = Suppliers.SupplierID
-WHERE Suppliers.CompanyName = 'Tokyo Traders';
+WHERE Suppliers.CompanyName LIKE 'Tokyo Traders';
