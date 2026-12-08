@@ -36,11 +36,9 @@ FROM Categories;
 -- 8
 -- 10. Examine the Products table. How does it identify the type (category) of each item sold? Write a query to list all of the seafood items we carry.
 -- It uses CategoryID to identify the category.
-SELECT Products.ProductID, Products.ProductName
+SELECT ProductID, ProductName, CategoryID
 FROM Products
-JOIN Categories
-ON Products.CategoryID = Categories.CategoryID
-WHERE Categories.CategoryName LIKE 'Seafood';
+WHERE CategoryID = 8;
 -- 11. What are the first and last names of all of the Northwind employees?
 SELECT FirstName, LastName
 FROM Employees;
@@ -60,8 +58,6 @@ SELECT *
 FROM Suppliers;
 -- 16. Examine the Products table. How do you know what supplier supplies each product? Write a query to list all the items that "Tokyo Traders" supplies to Northwind
 -- It uses SupplierID to identify the supplier.
-SELECT Products.ProductID, Products.ProductName
+SELECT ProductID, ProductName, SupplierID
 FROM Products
-JOIN Suppliers
-ON Products.SupplierID = Suppliers.SupplierID
-WHERE Suppliers.CompanyName LIKE 'Tokyo Traders';
+WHERE SupplierID = 4;
