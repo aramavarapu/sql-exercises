@@ -26,7 +26,7 @@ FROM Orders
 JOIN Shippers
 ON Orders.ShipVia = Shippers.ShipperID
 WHERE Orders.ShipCountry = 'Germany';
---6. List the order id, order date, ship name, ship address of all orders that ordered "Sasquatch Ale
+-- 6. List the order id, order date, ship name, ship address of all orders that ordered "Sasquatch Ale
 SELECT Orders.OrderID, Orders.OrderDate, Orders.ShipName, Orders.ShipAddress
 FROM Orders
 JOIN `Order Details`
